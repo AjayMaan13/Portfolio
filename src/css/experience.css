@@ -239,6 +239,10 @@
     gap: var(--space-6);
 }
 
+.lead-grid > .lead-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
 .lead-card {
     margin-bottom: 0;
     padding: var(--space-6);

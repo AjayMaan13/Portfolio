@@ -15,13 +15,13 @@ window.PORTFOLIO_LEADERSHIP = [
     current: true
   },
   {
-    id: 'swoc-mentor',
-    role: 'Open Source Mentor',
-    company: 'Social Winter of Code (SWOC)',
-    logo: 'src/images/swoc-logo.svg',
-    date: 'Dec 2025 – Mar 2026',
-    location: 'Remote',
-    highlights: ['Mentored 20+ contributors and reviewed 50+ pull requests across open-source projects.'],
+    id: 'united-way',
+    role: 'Fundraising Volunteer',
+    company: 'United Way Greater Toronto',
+    logo: 'src/images/united-way-logo.svg',
+    date: 'Nov 2025 – May 2026',
+    location: 'Toronto, ON',
+    highlights: ['Volunteered on fundraising for United Way Greater Toronto, supporting its economic empowerment cause.'],
     current: false
   },
   {
@@ -53,6 +53,16 @@ window.PORTFOLIO_LEADERSHIP = [
       'Mapped 45,000 incidents across 140 neighbourhoods in ESRI ArcGIS Pro with hotspot analysis.',
       'Trained a Databricks clustering model that grouped 50 incident types into 6 patterns.'
     ],
+    current: false
+  },
+  {
+    id: 'swoc-mentor',
+    role: 'Open Source Mentor',
+    company: 'Social Winter of Code (SWOC)',
+    logo: 'src/images/swoc-logo.svg',
+    date: 'Dec 2025 – Mar 2026',
+    location: 'Remote',
+    highlights: ['Mentored 20+ contributors and reviewed 50+ pull requests across open-source projects.'],
     current: false
   }
 ];

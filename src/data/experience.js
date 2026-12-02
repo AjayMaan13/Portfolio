@@ -52,8 +52,9 @@ window.PORTFOLIO_EXPERIENCE = [
     type: 'part-time',
     description: '',
     highlights: [
-      'Front-line support for students: answering inquiries and guiding them to college services and resources.',
-      'Prioritised competing requests in a fast-paced, agile environment to keep service timely.',
+      'Delivered front-line support to students at Seneca’s Service Hub by answering inquiries and directing them to the right college services and resources, giving them one place to get answers.',
+      'Kept service timely during busy periods by prioritizing competing requests and adapting quickly to changing needs in a fast-paced, agile environment.',
+      'Supported campus services by assisting students with day-to-day service requests, creating a positive and engaging experience for every visitor.',
       'Built communication, problem-solving and teamwork skills through daily interaction with students and staff.'
     ],
     technologies: ['Communication', 'Time Management', 'Problem Solving', 'Teamwork'],
