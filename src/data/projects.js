@@ -268,6 +268,31 @@ window.PORTFOLIO_PROJECTS = [
     team: 'Solo'
   },
   {
+    id: 'utmist-ai2',
+    title: 'UTMIST AI²: RL Fighting-Game Agent',
+    tagline: 'A PPO reinforcement-learning agent for a 1v1 platform-fighting game, built for the UTMIST AI² tournament.',
+    description:
+      'A reinforcement-learning agent for the UTMIST AI² tournament, a 1v1 platform-fighting game built on Pygame and PyMunk with a Stable Baselines 3 training framework. Trained a PPO agent with a shaped reward and a self-play curriculum, and tracked runs across seeds for reproducibility.',
+    date: '2025-03',
+    tracks: ['ai'],
+    featured: true,
+    featuredRank: 9,
+    points: [
+      'Trained a PPO reinforcement-learning agent in a 1v1 environment with Stable Baselines 3, reaching an 88% win rate.',
+      'Designed a shaped reward and self-play curriculum, cutting exploitability by 40% across 1,000 matches.',
+      'Tracked 20 seeds with Weights & Biases and Docker-based benchmarks for reproducible runs.'
+    ],
+    proof: ['88% win rate', '20 seeds tracked'],
+    tech: ['Python', 'Stable Baselines 3', 'PyTorch', 'Pygame', 'PyMunk', 'Weights & Biases', 'Docker'],
+    image: 'src/images/utmist-ai2.webp',
+    imageAlt: 'UTMIST AI² match: two cube-shaped fighters, orange Player 1 and blue Player 2, on a platform with damage percentages, state readouts and key indicators at the top',
+    links: {
+      github: 'https://github.com/AjayMaan13/UTMIST-AI2',
+      extra: [{ label: 'Tournament', url: 'https://www.utmist.ca/ai2' }]
+    },
+    team: 'Team entry'
+  },
+  {
     id: 'breathcam',
     title: 'BreathCam',
     tagline: 'Camera-based breathing-rate estimation, evaluated like a clinical study: Bland-Altman agreement, patient-level validation and a quality gate that refuses to guess. Research prototype, not a medical device.',

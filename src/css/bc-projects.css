@@ -427,30 +427,30 @@ button:focus-visible {
     background: var(--color-accent-primary);
 }
 
-/* First two featured projects: one per row, image left, details right */
+/* First two featured projects, and a lone last one when the count is odd: one per row, image left, details right */
 @media (min-width: 900px) {
-    .bc-featured-grid .bc-card:nth-child(-n + 2) {
+    .bc-featured-grid .bc-card:is(:nth-child(-n + 2), :last-child:nth-child(odd)) {
         grid-column: 1 / -1;
         flex-direction: row;
     }
 
-    .bc-featured-grid .bc-card:nth-child(-n + 2) .bc-image-wrapper {
+    .bc-featured-grid .bc-card:is(:nth-child(-n + 2), :last-child:nth-child(odd)) .bc-image-wrapper {
         flex: 0 0 42%;
         aspect-ratio: auto;
     }
 
-    .bc-featured-grid .bc-card:nth-child(-n + 2) .bc-image-link,
-    .bc-featured-grid .bc-card:nth-child(-n + 2) .bc-image {
+    .bc-featured-grid .bc-card:is(:nth-child(-n + 2), :last-child:nth-child(odd)) .bc-image-link,
+    .bc-featured-grid .bc-card:is(:nth-child(-n + 2), :last-child:nth-child(odd)) .bc-image {
         height: 100%;
     }
 
     /* show the whole screenshot in the tall image column instead of cropping it */
-    .bc-featured-grid .bc-card:nth-child(-n + 2) .bc-image {
+    .bc-featured-grid .bc-card:is(:nth-child(-n + 2), :last-child:nth-child(odd)) .bc-image {
         object-fit: contain;
         object-position: center;
     }
 
-    .bc-featured-grid .bc-card:nth-child(-n + 2) .bc-card-body {
+    .bc-featured-grid .bc-card:is(:nth-child(-n + 2), :last-child:nth-child(odd)) .bc-card-body {
         padding: var(--space-8);
     }
 }
